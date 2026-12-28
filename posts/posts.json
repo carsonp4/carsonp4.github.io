@@ -1,34 +1,218 @@
 [
   {
-    "slug": "welcome",
-    "category": "Notes",
-    "date": "2026-12-28",
-    "title": "A notebook for the curious",
-    "excerpt": "An introduction to this little corner of the internet.",
-    "file": "posts/welcome.md"
-  },
-  {
-    "slug": "basketball-data",
+    "slug": "predicting-basketball-injuries-using-llms",
     "category": "Sports",
     "date": "2026-12-28",
-    "title": "What can a box score actually tell us?",
-    "excerpt": "A starting point for thinking about basketball through data.",
-    "file": "posts/basketball-data.md"
+    "title": "Predicting Basketball Injuries Using LLMs",
+    "excerpt": "Coming soon: exploring how large language models can be used to predict basketball injuries.",
+    "file": "posts/predicting-basketball-injuries-using-llms.md"
   },
   {
-    "slug": "travel-data",
-    "category": "Travel",
+    "slug": "visiting-all-stadiums-in-one-season",
+    "category": "Sports",
     "date": "2026-12-28",
-    "title": "Mapping a trip, not just the route",
-    "excerpt": "Using data to understand the shape and rhythm of travel.",
-    "file": "posts/travel-data.md"
+    "title": "Visiting All Stadiums in One Season of All Sports Teams",
+    "excerpt": "Coming soon: analyzing the logistics and routing of visiting every stadium in a single season.",
+    "file": "posts/visiting-all-stadiums-in-one-season.md"
   },
   {
-    "slug": "movie-rankings",
+    "slug": "kobe-basketball-shot-analysis",
+    "category": "Sports",
+    "date": "2026-12-28",
+    "title": "Kobe Basketball Shot Analysis",
+    "excerpt": "Coming soon: a data-driven look at Kobe Bryant's shot selection and efficiency.",
+    "file": "posts/kobe-basketball-shot-analysis.md"
+  },
+  {
+    "slug": "nba-draft-lottery-variant-question",
+    "category": "Sports",
+    "date": "2026-12-28",
+    "title": "NBA Draft Lottery Variant Question",
+    "excerpt": "Coming soon: exploring probability and incentives in an NBA draft lottery variant.",
+    "file": "posts/nba-draft-lottery-variant-question.md"
+  },
+  {
+    "slug": "predicting-acc-standings",
+    "category": "Sports",
+    "date": "2026-12-28",
+    "title": "Predicting ACC Standings",
+    "excerpt": "Coming soon: modeling and forecasting ACC standings.",
+    "file": "posts/predicting-acc-standings.md"
+  },
+  {
+    "slug": "prep-for-duke-basketball-final-interview",
+    "category": "Sports",
+    "date": "2026-12-28",
+    "title": "Prep for Duke Basketball Final Interview",
+    "excerpt": "Coming soon: notes and analytical prep for a Duke Basketball final interview.",
+    "file": "posts/prep-for-duke-basketball-final-interview.md"
+  },
+  {
+    "slug": "bla-soccer-assessment",
+    "category": "Sports",
+    "date": "2026-12-28",
+    "title": "BLA Soccer Assessment",
+    "excerpt": "Coming soon: soccer analytics assessment for BLA.",
+    "file": "posts/bla-soccer-assessment.md"
+  },
+  {
+    "slug": "bla-soccer-presentation",
+    "category": "Sports",
+    "date": "2026-12-28",
+    "title": "BLA Soccer Presentation",
+    "excerpt": "Coming soon: presentation and key takeaways from the BLA soccer assessment.",
+    "file": "posts/bla-soccer-presentation.md"
+  },
+  {
+    "slug": "bla-basketball-points-predicted-assessment",
+    "category": "Sports",
+    "date": "2026-12-28",
+    "title": "BLA Basketball Points Predicted Assessment",
+    "excerpt": "Coming soon: evaluating predicted basketball points for BLA.",
+    "file": "posts/bla-basketball-points-predicted-assessment.md"
+  },
+  {
+    "slug": "predicting-which-movies-ill-like",
     "category": "Movies",
     "date": "2026-12-28",
-    "title": "The problem with a movie rating",
-    "excerpt": "A few thoughts on rankings, ratings, and personal taste.",
-    "file": "posts/movie-rankings.md"
+    "title": "Predicting Which Movies I'll Like",
+    "excerpt": "Coming soon: building a personal model to predict which movies I'll enjoy.",
+    "file": "posts/predicting-which-movies-ill-like.md"
+  },
+  {
+    "slug": "using-elo-to-rerank-my-5-star-movies",
+    "category": "Movies",
+    "date": "2026-12-28",
+    "title": "Using Elo to Rerank My 5-Star Movies",
+    "excerpt": "Coming soon: using an Elo rating system to break ties among my favorite 5-star films.",
+    "file": "posts/using-elo-to-rerank-my-5-star-movies.md"
+  },
+  {
+    "slug": "amc-a-list-scheduler",
+    "category": "Movies",
+    "date": "2026-12-28",
+    "title": "Making a Scheduler to Make Efficient Use of AMC A-List",
+    "excerpt": "Coming soon: optimizing movie schedules to get the most out of AMC A-List.",
+    "file": "posts/amc-a-list-scheduler.md"
+  },
+  {
+    "slug": "2024-summer-budget-trip",
+    "category": "Travel",
+    "date": "2026-12-28",
+    "title": "My 2024 Summer Budget Trip",
+    "excerpt": "Coming soon: breakdown and itinerary from my 2024 summer budget trip.",
+    "file": "posts/2024-summer-budget-trip.md"
+  },
+  {
+    "slug": "booking-flights-with-points-using-roame",
+    "category": "Travel",
+    "date": "2026-12-28",
+    "title": "Booking Flights with Points Using Roame",
+    "excerpt": "Coming soon: tips and examples for finding award flights using Roame.",
+    "file": "posts/booking-flights-with-points-using-roame.md"
+  },
+  {
+    "slug": "credit-card-recs-for-young-budget-travelers",
+    "category": "Travel",
+    "date": "2026-12-28",
+    "title": "My Credit Card Recs for Young Budget Travelers",
+    "excerpt": "Coming soon: credit card recommendations tailored for young budget travelers.",
+    "file": "posts/credit-card-recs-for-young-budget-travelers.md"
+  },
+  {
+    "slug": "aa-hotel-best-points-earning-bookings",
+    "category": "Travel",
+    "date": "2026-12-28",
+    "title": "AA Hotel Best Points-Earning Bookings",
+    "excerpt": "Coming soon: analyzing the best American Airlines Hotels bookings for earning points.",
+    "file": "posts/aa-hotel-best-points-earning-bookings.md"
+  },
+  {
+    "slug": "balkans-trip-itinerary",
+    "category": "Travel",
+    "date": "2026-12-28",
+    "title": "Balkans Trip Itinerary",
+    "excerpt": "Coming soon: route, stops, and planning notes for a Balkans trip.",
+    "file": "posts/balkans-trip-itinerary.md"
+  },
+  {
+    "slug": "south-america-trip-itinerary",
+    "category": "Travel",
+    "date": "2026-12-28",
+    "title": "South America Trip Itinerary",
+    "excerpt": "Coming soon: route, stops, and planning notes for a South America trip.",
+    "file": "posts/south-america-trip-itinerary.md"
+  },
+  {
+    "slug": "my-tracker-to-visit-the-world",
+    "category": "Travel",
+    "date": "2026-12-28",
+    "title": "My Tracker to Visit the World",
+    "excerpt": "Coming soon: how I track places visited and plan future travel.",
+    "file": "posts/my-tracker-to-visit-the-world.md"
+  },
+  {
+    "slug": "guide-to-airport-lounges-for-dummies",
+    "category": "Travel",
+    "date": "2026-12-28",
+    "title": "Guide to Airport Lounges for Dummies",
+    "excerpt": "Coming soon: a beginner-friendly guide to accessing and using airport lounges.",
+    "file": "posts/guide-to-airport-lounges-for-dummies.md"
+  },
+  {
+    "slug": "catan-time-for-variant-of-game",
+    "category": "Notes",
+    "date": "2026-12-28",
+    "title": "Catan Time for Variant of Game",
+    "excerpt": "Coming soon: analyzing game length for a Catan variant.",
+    "file": "posts/catan-time-for-variant-of-game.md"
+  },
+  {
+    "slug": "book-of-mormon-authors",
+    "category": "Notes",
+    "date": "2026-12-28",
+    "title": "Book of Mormon Authors",
+    "excerpt": "Coming soon: text and authorship analysis of the Book of Mormon.",
+    "file": "posts/book-of-mormon-authors.md"
+  },
+  {
+    "slug": "cvs-spatial-analysis-project",
+    "category": "Notes",
+    "date": "2026-12-28",
+    "title": "CVS Spatial Analysis Project",
+    "excerpt": "Coming soon: a spatial analysis project looking at CVS store locations.",
+    "file": "posts/cvs-spatial-analysis-project.md"
+  },
+  {
+    "slug": "jp-morgan-data-for-good-winning-projects",
+    "category": "Notes",
+    "date": "2026-12-28",
+    "title": "JP Morgan Data for Good Winning Projects",
+    "excerpt": "Coming soon: highlights and lessons from JP Morgan Data for Good winning projects.",
+    "file": "posts/jp-morgan-data-for-good-winning-projects.md"
+  },
+  {
+    "slug": "mastermind-solver",
+    "category": "Notes",
+    "date": "2026-12-28",
+    "title": "Mastermind Solver",
+    "excerpt": "Coming soon: building and analyzing an optimal solver for Mastermind.",
+    "file": "posts/mastermind-solver.md"
+  },
+  {
+    "slug": "monopoly-heatmap",
+    "category": "Notes",
+    "date": "2026-12-28",
+    "title": "Monopoly Heatmap",
+    "excerpt": "Coming soon: simulating Monopoly to map landing probabilities and property value.",
+    "file": "posts/monopoly-heatmap.md"
+  },
+  {
+    "slug": "thoughts-on-ra-as-ultimate-game-theory-problem",
+    "category": "Notes",
+    "date": "2026-12-28",
+    "title": "Thoughts on Ra as the Ultimate Game Theory Problem",
+    "excerpt": "Coming soon: exploring the board game Ra through the lens of game theory.",
+    "file": "posts/thoughts-on-ra-as-ultimate-game-theory-problem.md"
   }
 ]
