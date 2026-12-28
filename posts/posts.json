@@ -1,0 +1,34 @@
+[
+  {
+    "slug": "welcome",
+    "category": "Notes",
+    "date": "2026-12-28",
+    "title": "A notebook for the curious",
+    "excerpt": "An introduction to this little corner of the internet.",
+    "file": "posts/welcome.md"
+  },
+  {
+    "slug": "basketball-data",
+    "category": "Sports",
+    "date": "2026-12-28",
+    "title": "What can a box score actually tell us?",
+    "excerpt": "A starting point for thinking about basketball through data.",
+    "file": "posts/basketball-data.md"
+  },
+  {
+    "slug": "travel-data",
+    "category": "Travel",
+    "date": "2026-12-28",
+    "title": "Mapping a trip, not just the route",
+    "excerpt": "Using data to understand the shape and rhythm of travel.",
+    "file": "posts/travel-data.md"
+  },
+  {
+    "slug": "movie-rankings",
+    "category": "Movies",
+    "date": "2026-12-28",
+    "title": "The problem with a movie rating",
+    "excerpt": "A few thoughts on rankings, ratings, and personal taste.",
+    "file": "posts/movie-rankings.md"
+  }
+]
